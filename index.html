@@ -52,6 +52,53 @@
       text-decoration: underline;
       text-underline-offset: 3px;
     }
+
+    /* IntentOps architecture artwork for the selected-projects grid. */
+    .art-intentops {
+      background: radial-gradient(circle at 50% 45%, #304b55 0, #1c2d3a 58%, #15212d 100%);
+    }
+    .intent-pipeline {
+      width: min(360px, 88%);
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 8px;
+      position: relative;
+      z-index: 1;
+      margin-top: -8px;
+    }
+    .intent-pipeline span {
+      min-height: 43px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 3px;
+      border: 1px solid rgba(167, 243, 208, .35);
+      border-radius: 4px;
+      background: rgba(15, 26, 37, .82);
+      color: #d9f4e8;
+      font: 8px var(--mono);
+      letter-spacing: .15px;
+      text-align: center;
+    }
+    .intent-pipeline span small {
+      color: #a8d6c0;
+      font: 7px var(--mono);
+      opacity: .8;
+    }
+    .intent-pipeline span:nth-child(4) {
+      border-color: rgba(209, 250, 119, .75);
+      color: #d1fa77;
+    }
+    .intentops-role {
+      padding-left: 10px;
+      border-left: 2px solid rgba(167, 243, 208, .55);
+    }
+    .intentops-role strong { color: #d8f3e5; }
+    @media (max-width: 720px) {
+      .intent-pipeline { width: min(360px, 90%); gap: 6px; }
+      .intent-pipeline span { min-height: 40px; font-size: 7px; }
+    }
   </style>
 </head>
 <body>
@@ -88,12 +135,12 @@
         <div class="hero-scroll"><span class="scroll-line"></span> SCROLL TO EXPLORE</div>
       </section>
 
-      <section class="proof-strip" aria-label="Research, patent and recognition highlights">
+      <section class="proof-strip" aria-label="Professional highlights">
         <div class="proof-inner">
-          <div class="proof-item"><strong>1</strong><small>Published Indian<br>patent application</small></div>
+          <div class="proof-item"><strong>3+</strong><small>Years in software<br>engineering</small></div>
+          <div class="proof-item"><strong>10+</strong><small>Production 5G<br>features delivered</small></div>
           <div class="proof-item"><strong>4</strong><small>IEEE research<br>publications</small></div>
           <div class="proof-item"><strong>2</strong><small>Dell FP5G Hackathon<br>awards · 2025 &amp; 2026</small></div>
-          <div class="proof-item"><strong>★</strong><small>Best Outgoing<br>Student · B.E.</small></div>
         </div>
       </section>
 
@@ -115,14 +162,36 @@
 
       <section class="section section-dark" id="work">
         <div class="section-wrap">
-          <div class="section-heading section-heading-row reveal"><div><p class="section-index">02 — SELECTED WORK</p><h2>Ideas built into<br><em>working systems.</em></h2></div><p class="heading-note">A selection of applied AI, telecom, blockchain and IoT projects — each focused on a problem worth solving.</p></div>
+          <div class="section-heading section-heading-row reveal"><div><p class="section-index">02 — SELECTED WORK</p><h2>Ideas built into<br><em>working systems.</em></h2></div><p class="heading-note">A selection of agentic AI, telecom, blockchain and IoT projects — each focused on a problem worth solving.</p></div>
           <div class="projects-grid">
             <article class="project-card project-featured reveal"><div class="project-top"><span class="project-label">01 / APPLIED ML · TELECOM</span><span class="project-arrow" aria-hidden="true">↗</span></div><div class="project-art art-gnss"><div class="radar-rings"><span></span><span></span><span></span><b></b></div><div class="art-chip">GNSS / SIGNAL CLASSIFICATION</div></div><div class="project-body"><div class="project-heading"><h3>GNSS Denial Detection</h3><span class="project-type">Production module</span></div><p>Delivered an ML-based detection module for real-time telecom signal data, including end-to-end model deployment and cross-functional collaboration with Canada-based teams.</p><div class="project-footer"><div class="tag-row"><span>ML classification</span><span>Model deployment</span><span>5G RAN</span></div><span class="project-context">Dell Technologies</span></div></div></article>
-            <article class="project-card reveal"><div class="project-top"><span class="project-label">02 / AI + BLOCKCHAIN</span><span class="project-arrow" aria-hidden="true">↗</span></div><div class="project-art art-shield"><div class="shield-shape"><span>✓</span></div><div class="shield-orbit"></div><div class="art-chip">SIM SWAP · AUDIT TRAIL</div></div><div class="project-body"><div class="project-heading"><h3>SwapShield</h3><span class="metric-pill">92% accuracy</span></div><p>AI-driven blockchain audit trail designed to detect SIM-swap fraud in a telecom environment.</p><div class="project-footer"><div class="tag-row"><span>Python</span><span>TensorFlow</span><span>Blockchain</span></div><span class="project-context">FP5G Hackathon · 2025</span></div></div></article>
-            <article class="project-card reveal"><div class="project-top"><span class="project-label">03 / COMPUTER VISION</span><span class="project-arrow" aria-hidden="true">↗</span></div><div class="project-art art-vision"><div class="vision-window"><span class="face-box"></span><span class="mask-band"></span><span class="vision-label">MASK DETECTED · 95%</span></div><div class="art-chip">LIVE VIDEO ANALYSIS</div></div><div class="project-body"><div class="project-heading"><h3>Face & Mask Detection</h3><span class="metric-pill">95% accuracy</span></div><p>Computer-vision surveillance solution using the Viola–Jones algorithm and SVM classification on live video.</p><div class="project-footer"><div class="tag-row"><span>Python</span><span>OpenCV</span><span>scikit-learn</span></div><span class="project-context">Computer vision</span></div></div></article>
-            <article class="project-card reveal"><div class="project-top"><span class="project-label">04 / IOT · CLOUD</span><span class="project-arrow" aria-hidden="true">↗</span></div><div class="project-art art-weather"><div class="weather-sun"></div><div class="weather-cloud"><i></i><i></i><i></i></div><div class="weather-pulse"></div><div class="art-chip">SENSOR → CLOUD → ALERT</div></div><div class="project-body"><div class="project-heading"><h3>Smart Weather Monitoring</h3><span class="metric-pill">&lt; 2 sec latency</span></div><p>Real-time environmental monitoring and alerting pipeline integrating connected sensors with cloud services.</p><div class="project-footer"><div class="tag-row"><span>AWS IoT</span><span>MQTT</span><span>Node-RED</span></div><span class="project-context">IoT engineering</span></div></div></article>
-            <article class="project-card project-compact reveal"><div class="project-top"><span class="project-label">05 / WEB3</span><span class="project-arrow" aria-hidden="true">↗</span></div><div class="compact-symbol">₿<span>↗</span></div><div class="project-body"><h3>MadeCrypt</h3><p>Cryptocurrency trading platform with real-time blockchain integration and 500+ simulated transactions.</p><div class="tag-row"><span>Solidity</span><span>Ethereum</span><span>REST API</span></div></div></article>
-            <article class="project-card project-compact reveal"><div class="project-top"><span class="project-label">06 / DEFI</span><span class="project-arrow" aria-hidden="true">↗</span></div><div class="compact-symbol compact-symbol-alt">◇<span>◎</span></div><div class="project-body"><h3>Decentralised Finance App</h3><p>Polygon / Ethereum transaction platform with MetaMask wallet integration.</p><div class="tag-row"><span>Polygon</span><span>Solidity</span><span>MetaMask</span></div></div></article>
+            <article class="project-card reveal">
+              <div class="project-top"><span class="project-label">02 / AGENTIC AI · NETWORK OPERATIONS</span><span class="project-arrow" aria-hidden="true">↗</span></div>
+              <div class="project-art art-intentops">
+                <div class="intent-pipeline" aria-label="Seven-stage agentic workflow">
+                  <span><small>01</small>Parse</span>
+                  <span><small>02</small>Decompose</span>
+                  <span><small>03</small>Generate</span>
+                  <span><small>04</small>Simulate</span>
+                  <span><small>05</small>Execute</span>
+                  <span><small>06</small>Monitor</span>
+                  <span><small>07</small>Self-Heal</span>
+                </div>
+                <div class="art-chip">NATURAL LANGUAGE → NETWORK INTENT</div>
+              </div>
+              <div class="project-body">
+                <div class="project-heading"><h3>IntentOps</h3><span class="project-type">Hackathon prototype</span></div>
+                <p>Built a natural-language interface for network operators, replacing manual CLI/GUI slice configuration with a structured intent workflow. A seven-stage LangGraph pipeline — Parse, Decompose, Generate, Simulate, Execute, Monitor and Self-Heal — uses a NetworkX Intent Decomposition Graph to map requests into RAN, Core and Transport configuration primitives. GPT-4o with a rule-based fallback powers intent processing; FastAPI and WebSockets stream live agent activity and KPI updates.</p>
+                <p class="intentops-role"><strong>My role:</strong> Team &amp; Backend Lead — architecture, orchestration engine, Intent Decomposition Graph engine and backend. Safety controls included schema validation, command allowlisting, pre-execution simulation, human approval, a circuit breaker, KPI drift monitoring and one-click rollback.</p>
+                <div class="tag-row"><span>LangGraph</span><span>NetworkX</span><span>GPT-4o</span><span>FastAPI</span><span>WebSockets</span></div>
+                <div class="project-footer"><span class="project-context">FP5G Hackathon 2026 · Creativity &amp; Innovation Award</span></div>
+              </div>
+            </article>
+            <article class="project-card reveal"><div class="project-top"><span class="project-label">03 / AI + BLOCKCHAIN</span><span class="project-arrow" aria-hidden="true">↗</span></div><div class="project-art art-shield"><div class="shield-shape"><span>✓</span></div><div class="shield-orbit"></div><div class="art-chip">SIM SWAP · AUDIT TRAIL</div></div><div class="project-body"><div class="project-heading"><h3>SwapShield</h3><span class="metric-pill">92% accuracy</span></div><p>AI-driven blockchain audit trail designed to detect SIM-swap fraud in a telecom environment.</p><div class="project-footer"><div class="tag-row"><span>Python</span><span>TensorFlow</span><span>Blockchain</span></div><span class="project-context">FP5G Hackathon · 2025</span></div></div></article>
+            <article class="project-card reveal"><div class="project-top"><span class="project-label">04 / COMPUTER VISION</span><span class="project-arrow" aria-hidden="true">↗</span></div><div class="project-art art-vision"><div class="vision-window"><span class="face-box"></span><span class="mask-band"></span><span class="vision-label">MASK DETECTED · 95%</span></div><div class="art-chip">LIVE VIDEO ANALYSIS</div></div><div class="project-body"><div class="project-heading"><h3>Face & Mask Detection</h3><span class="metric-pill">95% accuracy</span></div><p>Computer-vision surveillance solution using the Viola–Jones algorithm and SVM classification on live video.</p><div class="project-footer"><div class="tag-row"><span>Python</span><span>OpenCV</span><span>scikit-learn</span></div><span class="project-context">Computer vision</span></div></div></article>
+            <article class="project-card reveal"><div class="project-top"><span class="project-label">05 / IOT · CLOUD</span><span class="project-arrow" aria-hidden="true">↗</span></div><div class="project-art art-weather"><div class="weather-sun"></div><div class="weather-cloud"><i></i><i></i><i></i></div><div class="weather-pulse"></div><div class="art-chip">SENSOR → CLOUD → ALERT</div></div><div class="project-body"><div class="project-heading"><h3>Smart Weather Monitoring</h3><span class="metric-pill">&lt; 2 sec latency</span></div><p>Real-time environmental monitoring and alerting pipeline integrating connected sensors with cloud services.</p><div class="project-footer"><div class="tag-row"><span>AWS IoT</span><span>MQTT</span><span>Node-RED</span></div><span class="project-context">IoT engineering</span></div></div></article>
+            <article class="project-card project-compact reveal"><div class="project-top"><span class="project-label">06 / WEB3</span><span class="project-arrow" aria-hidden="true">↗</span></div><div class="compact-symbol">₿<span>↗</span></div><div class="project-body"><h3>MadeCrypt</h3><p>Cryptocurrency trading platform with real-time blockchain integration and 500+ simulated transactions.</p><div class="tag-row"><span>Solidity</span><span>Ethereum</span><span>REST API</span></div></div></article>
+            <article class="project-card project-compact reveal"><div class="project-top"><span class="project-label">07 / DEFI</span><span class="project-arrow" aria-hidden="true">↗</span></div><div class="compact-symbol compact-symbol-alt">◇<span>◎</span></div><div class="project-body"><h3>Decentralised Finance App</h3><p>Polygon / Ethereum transaction platform with MetaMask wallet integration.</p><div class="tag-row"><span>Polygon</span><span>Solidity</span><span>MetaMask</span></div></div></article>
           </div>
           <p class="section-footnote">Selected projects and reported metrics are based on my résumé. Source code and demos are not linked where public URLs were not provided.</p>
         </div>
