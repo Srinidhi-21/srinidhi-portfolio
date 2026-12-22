@@ -95,7 +95,21 @@
       border-left: 2px solid rgba(167, 243, 208, .55);
     }
     .intentops-role strong { color: #d8f3e5; }
+
+    /* Five professional highlights, including the published Indian patent application. */
+    .proof-inner { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+    @media (max-width: 1000px) {
+      .proof-inner { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    }
     @media (max-width: 720px) {
+      .proof-inner { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .proof-item:nth-child(5) {
+        grid-column: 1 / -1;
+        justify-content: center;
+        border-left: 0;
+        border-top: 1px solid #354051;
+        padding-left: 8px;
+      }
       .intent-pipeline { width: min(360px, 90%); gap: 6px; }
       .intent-pipeline span { min-height: 40px; font-size: 7px; }
     }
@@ -140,6 +154,7 @@
           <div class="proof-item"><strong>3+</strong><small>Years in software<br>engineering</small></div>
           <div class="proof-item"><strong>10+</strong><small>Production 5G<br>features delivered</small></div>
           <div class="proof-item"><strong>4</strong><small>IEEE research<br>publications</small></div>
+          <div class="proof-item"><strong>1</strong><small>Published Indian patent<br>application</small></div>
           <div class="proof-item"><strong>2</strong><small>Dell FP5G Hackathon<br>awards · 2025 &amp; 2026</small></div>
         </div>
       </section>
@@ -181,8 +196,8 @@
               </div>
               <div class="project-body">
                 <div class="project-heading"><h3>IntentOps</h3><span class="project-type">Hackathon prototype</span></div>
-                <p>Built a natural-language interface for network operators, replacing manual CLI/GUI slice configuration with a structured intent workflow. A seven-stage LangGraph pipeline — Parse, Decompose, Generate, Simulate, Execute, Monitor and Self-Heal — uses a NetworkX Intent Decomposition Graph to map requests into RAN, Core and Transport configuration primitives. GPT-4o with a rule-based fallback powers intent processing; FastAPI and WebSockets stream live agent activity and KPI updates.</p>
-                <p class="intentops-role"><strong>My role:</strong> Team &amp; Backend Lead — architecture, orchestration engine, Intent Decomposition Graph engine and backend. Safety controls included schema validation, command allowlisting, pre-execution simulation, human approval, a circuit breaker, KPI drift monitoring and one-click rollback.</p>
+                <p>Built an agentic AI interface that lets network operators configure network slices through natural-language intents instead of manual CLI/GUI workflows. A LangGraph pipeline translates requests into RAN, Core and Transport configurations using GPT-4o, NetworkX, FastAPI and WebSockets, with simulation and safety checks before execution.</p>
+                <p class="intentops-role"><strong>My role:</strong> Team &amp; Backend Lead — architecture, orchestration engine, Intent Decomposition Graph and backend.</p>
                 <div class="tag-row"><span>LangGraph</span><span>NetworkX</span><span>GPT-4o</span><span>FastAPI</span><span>WebSockets</span></div>
                 <div class="project-footer"><span class="project-context">FP5G Hackathon 2026 · Creativity &amp; Innovation Award</span></div>
               </div>
