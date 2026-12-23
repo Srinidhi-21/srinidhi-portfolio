@@ -52,25 +52,6 @@
       text-decoration: underline;
       text-underline-offset: 3px;
     }
-    .dell-ip-note {
-      margin-top: 18px;
-      padding: 13px 14px;
-      border-left: 2px solid rgba(167, 243, 208, .55);
-      background: rgba(167, 243, 208, .045);
-    }
-    .dell-ip-note .mini-label { margin-bottom: 7px; }
-    .dell-ip-note strong {
-      display: block;
-      color: #d8f3e5;
-      font-size: 13px;
-      line-height: 1.5;
-    }
-    .dell-ip-note p:last-child {
-      margin: 5px 0 0;
-      color: var(--muted, #aab5c5);
-      font-size: 11px;
-      line-height: 1.6;
-    }
 
     /* IntentOps architecture artwork for the selected-projects grid. */
     .art-intentops {
@@ -114,6 +95,13 @@
       border-left: 2px solid rgba(167, 243, 208, .55);
     }
     .intentops-role strong { color: #d8f3e5; }
+    .project-role {
+      margin: 14px 0 0;
+      padding: 10px 0 0 10px;
+      border-left: 2px solid rgba(167, 243, 208, .55);
+      color: inherit;
+    }
+    .project-role strong { color: #d8f3e5; }
 
     /* Five professional highlights, including the published Indian patent application. */
     .proof-inner { grid-template-columns: repeat(5, minmax(0, 1fr)); }
@@ -198,7 +186,7 @@
         <div class="section-wrap">
           <div class="section-heading section-heading-row reveal"><div><p class="section-index">02 — SELECTED WORK</p><h2>Ideas built into<br><em>working systems.</em></h2></div><p class="heading-note">A selection of agentic AI, telecom, blockchain and IoT projects — each focused on a problem worth solving.</p></div>
           <div class="projects-grid">
-            <article class="project-card project-featured reveal"><div class="project-top"><span class="project-label">01 / APPLIED ML · TELECOM</span><span class="project-arrow" aria-hidden="true">↗</span></div><div class="project-art art-gnss"><div class="radar-rings"><span></span><span></span><span></span><b></b></div><div class="art-chip">GNSS / SIGNAL CLASSIFICATION</div></div><div class="project-body"><div class="project-heading"><h3>GNSS Denial Detection</h3><span class="project-type">Production module</span></div><p>Developed an LSTM-based clock-drift prediction model to support longer timing holdover during GNSS signal loss. Evaluated edge-inference frameworks and supported end-to-end model deployment for telecom systems.</p><div class="project-footer"><div class="tag-row"><span>ML classification</span><span>Model deployment</span><span>5G RAN</span></div><span class="project-context">Dell Technologies</span></div></div></article>
+            <article class="project-card project-featured reveal"><div class="project-top"><span class="project-label">01 / APPLIED ML · TELECOM</span><span class="project-arrow" aria-hidden="true">↗</span></div><div class="project-art art-gnss"><div class="radar-rings"><span></span><span></span><span></span><b></b></div><div class="art-chip">GNSS / SIGNAL CLASSIFICATION</div></div><div class="project-body"><div class="project-heading"><h3>GNSS Denial Detection</h3><span class="project-type">Production module</span></div><p>Delivered an ML-based detection module for real-time telecom signal data to support timing resilience when GNSS signals are unavailable.</p><p class="project-role"><strong>My role:</strong> ML model development and deployment — designed and trained an LSTM clock-drift prediction model, evaluated embedded inference frameworks, and ported and benchmarked the model on Raspberry Pi 5 in collaboration with Canada-based teams.</p><div class="project-footer"><div class="tag-row"><span>ML classification</span><span>Model deployment</span><span>5G RAN</span></div><span class="project-context">Dell Technologies</span></div></div></article>
             <article class="project-card reveal">
               <div class="project-top"><span class="project-label">02 / AGENTIC AI · NETWORK OPERATIONS</span><span class="project-arrow" aria-hidden="true">↗</span></div>
               <div class="project-art art-intentops">
@@ -215,17 +203,17 @@
               </div>
               <div class="project-body">
                 <div class="project-heading"><h3>IntentOps</h3><span class="project-type">Hackathon prototype</span></div>
-                <p>Built a natural-language interface for network operators to configure slices through an agentic workflow instead of manual CLI/GUI steps. A seven-stage LangGraph pipeline maps intents into RAN, Core and Transport configurations using NetworkX, GPT-4o with a rule-based fallback, FastAPI and WebSockets, with simulation and safeguards before execution.</p>
+                <p>Built an agentic AI interface that lets network operators configure network slices through natural-language intents instead of manual CLI/GUI workflows. A LangGraph pipeline translates requests into RAN, Core and Transport configurations using GPT-4o, NetworkX, FastAPI and WebSockets, with simulation and safety checks before execution.</p>
                 <p class="intentops-role"><strong>My role:</strong> Team &amp; Backend Lead — architecture, orchestration engine, Intent Decomposition Graph and backend.</p>
                 <div class="tag-row"><span>LangGraph</span><span>NetworkX</span><span>GPT-4o</span><span>FastAPI</span><span>WebSockets</span></div>
                 <div class="project-footer"><span class="project-context">FP5G Hackathon 2026 · Creativity &amp; Innovation Award</span></div>
               </div>
             </article>
-            <article class="project-card reveal"><div class="project-top"><span class="project-label">03 / AI + BLOCKCHAIN</span><span class="project-arrow" aria-hidden="true">↗</span></div><div class="project-art art-shield"><div class="shield-shape"><span>✓</span></div><div class="shield-orbit"></div><div class="art-chip">SIM SWAP · AUDIT TRAIL</div></div><div class="project-body"><div class="project-heading"><h3>SwapShield</h3><span class="metric-pill">92% accuracy</span></div><p>Built a SIM-swap fraud detection prototype combining a Bidirectional LSTM model with explainable risk scoring and a blockchain-backed audit trail for traceable fraud assessments.</p><div class="project-footer"><div class="tag-row"><span>Python</span><span>TensorFlow</span><span>Blockchain</span></div><span class="project-context">FP5G Hackathon · 2025</span></div></div></article>
-            <article class="project-card reveal"><div class="project-top"><span class="project-label">04 / COMPUTER VISION</span><span class="project-arrow" aria-hidden="true">↗</span></div><div class="project-art art-vision"><div class="vision-window"><span class="face-box"></span><span class="mask-band"></span><span class="vision-label">MASK DETECTED · 95%</span></div><div class="art-chip">LIVE VIDEO ANALYSIS</div></div><div class="project-body"><div class="project-heading"><h3>Face & Mask Detection</h3><span class="metric-pill">95% accuracy</span></div><p>Built a live-video face and mask detection system using Viola–Jones face detection and SVM-based classification to identify mask usage.</p><div class="project-footer"><div class="tag-row"><span>Python</span><span>OpenCV</span><span>scikit-learn</span></div><span class="project-context">Computer vision</span></div></div></article>
-            <article class="project-card reveal"><div class="project-top"><span class="project-label">05 / IOT · CLOUD</span><span class="project-arrow" aria-hidden="true">↗</span></div><div class="project-art art-weather"><div class="weather-sun"></div><div class="weather-cloud"><i></i><i></i><i></i></div><div class="weather-pulse"></div><div class="art-chip">SENSOR → CLOUD → ALERT</div></div><div class="project-body"><div class="project-heading"><h3>Smart Weather Monitoring</h3><span class="metric-pill">&lt; 2 sec latency</span></div><p>Connected environmental sensors to an AWS IoT and MQTT cloud pipeline that processes readings and triggers automated weather alerts, with under-two-second alert latency.</p><div class="project-footer"><div class="tag-row"><span>AWS IoT</span><span>MQTT</span><span>Node-RED</span></div><span class="project-context">IoT engineering</span></div></div></article>
-            <article class="project-card project-compact reveal"><div class="project-top"><span class="project-label">06 / WEB3</span><span class="project-arrow" aria-hidden="true">↗</span></div><div class="compact-symbol">₿<span>↗</span></div><div class="project-body"><h3>MadeCrypt</h3><p>Developed a Solidity- and Ethereum-based cryptocurrency trading platform with REST API integration, validating the workflow through 500+ simulated transactions.</p><div class="tag-row"><span>Solidity</span><span>Ethereum</span><span>REST API</span></div></div></article>
-            <article class="project-card project-compact reveal"><div class="project-top"><span class="project-label">07 / DEFI</span><span class="project-arrow" aria-hidden="true">↗</span></div><div class="compact-symbol compact-symbol-alt">◇<span>◎</span></div><div class="project-body"><h3>Decentralised Finance App</h3><p>Built a decentralised transaction platform on Polygon and Ethereum with MetaMask wallet integration, enabling users to connect a wallet and interact with blockchain transactions.</p><div class="tag-row"><span>Polygon</span><span>Solidity</span><span>MetaMask</span></div></div></article>
+            <article class="project-card reveal"><div class="project-top"><span class="project-label">03 / AI + BLOCKCHAIN</span><span class="project-arrow" aria-hidden="true">↗</span></div><div class="project-art art-shield"><div class="shield-shape"><span>✓</span></div><div class="shield-orbit"></div><div class="art-chip">SIM SWAP · AUDIT TRAIL</div></div><div class="project-body"><div class="project-heading"><h3>SwapShield</h3><span class="metric-pill">92% accuracy</span></div><p>AI-driven SIM-swap fraud detection combining a Bidirectional LSTM model, explainable risk scoring and a blockchain-anchored audit trail for telecom security.</p><p class="project-role"><strong>My role:</strong> Team Lead — led end-to-end development across the fraud-detection model, explainability and risk scoring, Ethereum smart-contract audit trail, and application integration.</p><div class="project-footer"><div class="tag-row"><span>Python</span><span>TensorFlow</span><span>Blockchain</span></div><span class="project-context">FP5G Hackathon · 2025</span></div></div></article>
+            <article class="project-card reveal"><div class="project-top"><span class="project-label">04 / COMPUTER VISION</span><span class="project-arrow" aria-hidden="true">↗</span></div><div class="project-art art-vision"><div class="vision-window"><span class="face-box"></span><span class="mask-band"></span><span class="vision-label">MASK DETECTED · 95%</span></div><div class="art-chip">LIVE VIDEO ANALYSIS</div></div><div class="project-body"><div class="project-heading"><h3>Face & Mask Detection</h3><span class="metric-pill">95% accuracy</span></div><p>Built a live-video computer-vision solution for face recognition and mask detection using the Viola–Jones algorithm and SVM classification, achieving 95% mask-detection accuracy.</p><p class="project-role"><strong>My role:</strong> Team Lead — handled end-to-end development of the Python/OpenCV solution, from implementing the detection and classification workflow to testing it on live video.</p><div class="project-footer"><div class="tag-row"><span>Python</span><span>OpenCV</span><span>scikit-learn</span></div><span class="project-context">Computer vision</span></div></div></article>
+            <article class="project-card reveal"><div class="project-top"><span class="project-label">05 / IOT · CLOUD</span><span class="project-arrow" aria-hidden="true">↗</span></div><div class="project-art art-weather"><div class="weather-sun"></div><div class="weather-cloud"><i></i><i></i><i></i></div><div class="weather-pulse"></div><div class="art-chip">SENSOR → CLOUD → ALERT</div></div><div class="project-body"><div class="project-heading"><h3>Smart Weather Monitoring</h3><span class="metric-pill">&lt; 2 sec latency</span></div><p>Built a real-time environmental monitoring and alerting pipeline connecting sensor data to cloud services, with alert latency under two seconds.</p><p class="project-role"><strong>My role:</strong> Team Lead — developed the end-to-end IoT solution, integrating AWS IoT, MQTT, Node-RED, ThingsBoard and IFTTT for sensor monitoring and alerts.</p><div class="project-footer"><div class="tag-row"><span>AWS IoT</span><span>MQTT</span><span>Node-RED</span></div><span class="project-context">IoT engineering</span></div></div></article>
+            <article class="project-card project-compact reveal"><div class="project-top"><span class="project-label">06 / WEB3</span><span class="project-arrow" aria-hidden="true">↗</span></div><div class="compact-symbol">₿<span>↗</span></div><div class="project-body"><h3>MadeCrypt</h3><p>Developed a cryptocurrency trading platform with real-time Ethereum blockchain integration, processing 500+ simulated transactions.</p><p class="project-role"><strong>My role:</strong> Team Lead — designed and built the Solidity smart contracts and JavaScript/REST API integration, and validated the platform through simulated transactions.</p><div class="tag-row"><span>Solidity</span><span>Ethereum</span><span>REST API</span></div></div></article>
+            <article class="project-card project-compact reveal"><div class="project-top"><span class="project-label">07 / DEFI</span><span class="project-arrow" aria-hidden="true">↗</span></div><div class="compact-symbol compact-symbol-alt">◇<span>◎</span></div><div class="project-body"><h3>Decentralised Finance App</h3><p>Developed a decentralised finance application for Polygon/Ethereum transactions with MetaMask wallet integration; recognised with the Best Project Award.</p><p class="project-role"><strong>My role:</strong> Team Lead — led end-to-end development, including Solidity-based transaction workflows and MetaMask wallet connectivity.</p><div class="tag-row"><span>Polygon</span><span>Solidity</span><span>MetaMask</span></div></div></article>
           </div>
           <p class="section-footnote">Selected projects and reported metrics are based on my résumé. Source code and demos are not linked where public URLs were not provided.</p>
         </div>
@@ -293,11 +281,11 @@
                 <p class="patent-number">Application No. 202241030914 A</p>
                 <a class="patent-resource-link" href="https://search.ipindia.gov.in/IPOJournal/Journal/Patent" target="_blank" rel="noopener noreferrer">Open IP India Patent Journal ↗</a>
                 <div class="patent-date"><span>Published</span><strong>June 2022</strong></div>
-                <div class="dell-ip-note">
-                  <p class="mini-label">ADDITIONAL DELL IP CONTRIBUTIONS</p>
-                  <strong>2 patent applications filed at Dell Technologies</strong>
-                  <p>Both applications are pending and have not yet been granted. Titles and technical details are not displayed.</p>
-                </div>
+              </article>
+              <article class="patent-card reveal">
+                <div class="research-heading"><span class="research-icon">⬡</span><div><p class="mini-label">COMPANY IP</p><h3>Dell patent contributions</h3></div></div>
+                <h4>Two Dell-authorized invention disclosures</h4>
+                <p>The application titles and technical details are withheld from public disclosure while the patent applications remain pending.</p>
               </article>
               <article class="awards-card reveal"><p class="mini-label">AWARDS & LEADERSHIP</p><div class="award-item"><span class="award-star">✳</span><div><h4>Creativity &amp; Innovation Award</h4><p>Dell Technologies FP5G Hackathon · 2026</p></div></div><div class="award-item"><span class="award-star">✳</span><div><h4>Business Value & Impact Award</h4><p>Dell Technologies FP5G Hackathon · 2025</p></div></div><div class="award-item"><span class="award-star">✳</span><div><h4>Women Intern of the Year</h4><p>Women Power India Awards / Raj Square and MSME CCII · 2022</p></div></div><div class="award-item"><span class="award-star">✳</span><div><h4>Best Outgoing Student Award</h4><p>Sri Sairam Engineering College · 2022</p></div></div><div class="award-item"><span class="award-star">✳</span><div><h4>IEEE ITS Student Branch Vice Chairman</h4><p>August 2021 — April 2022</p></div></div></article>
             </div>
@@ -313,7 +301,7 @@
             <article class="education-card reveal"><span class="edu-mark">B.E.</span><div><p class="mini-label">2018 — 2022</p><h3>B.E., Computer Science Engineering</h3><p>Sri Sairam Engineering College · Anna University, Chennai</p><strong>CGPA 9.2 / 10 · First Class with Distinction</strong></div></article>
           </div>
           <div class="toolkit-grid">
-            <div class="toolkit-block reveal"><p class="mini-label">LANGUAGES</p><div class="language-list"><div><span>English</span><strong>C1 · IELTS 7.5/9</strong></div><div><span>Tamil</span><strong>Native</strong></div><div><span>Hindi</span><strong>Limited working proficiency</strong></div><div><span>German</span><strong>A1 · learning A2 now</strong></div></div></div>
+            <div class="toolkit-block reveal"><p class="mini-label">LANGUAGES</p><div class="language-list"><div><span>English</span><strong>C1 · IELTS 7.5/9</strong></div><div><span>Tamil</span><strong>Native</strong></div><div><span>Hindi</span><strong>Limited working proficiency</strong></div><div><span>German</span><strong>A1 · currently learning A2</strong></div></div></div>
             <div class="toolkit-block reveal"><p class="mini-label">SELECTED CERTIFICATIONS</p><div class="cert-chips"><span>Applied Machine Learning in Python · Coursera</span><span>TensorFlow for AI, ML & Deep Learning · Coursera</span><span>Deep Learning Onramp · MathWorks</span><span>GCP Fundamentals · Coursera</span><span>Python for Data Science · IBM</span><span>Mathematical Foundations for Cryptography · Coursera</span><span>AWS Solutions Architect – Associate · expected 2027</span></div></div>
           </div>
         </div>
